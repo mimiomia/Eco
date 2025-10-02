@@ -1,60 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.cardview.widget.CardView
+<com.google.android.material.card.MaterialCardView
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/cardViewHorizontal"
-    android:layout_width="150dp"
-    android:layout_height="200dp"
+    android:id="@+id/cardViewItem"
+    android:layout_width="140dp"
+    android:layout_height="180dp"
     android:layout_marginStart="8dp"
     android:layout_marginEnd="8dp"
+    android:layout_marginTop="4dp"
+    android:layout_marginBottom="4dp"
     app:cardCornerRadius="16dp"
-    android:background="@drawable/card_background"
-    app:cardElevation="4dp">
+    app:cardElevation="0dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="#40EFEBE9"
+
+    app:cardBackgroundColor="@android:color/transparent"
+
+    android:background="@drawable/card_glass_background">
 
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent">
 
         <ImageView
-            android:id="@+id/iv_capa_album"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:id="@+id/iv_capa"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
             android:scaleType="centerCrop"
+            android:adjustViewBounds="true"
+            android:background="@drawable/image_circle_background"
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/tv_titulo_card"
+            app:layout_constraintVertical_chainStyle="packed"
+            app:layout_constraintVertical_bias="0.5"
+            android:layout_marginTop="16dp"
             tools:src="@tools:sample/avatars" />
 
         <TextView
-            android:id="@+id/tv_album_title"
+            android:id="@+id/tv_titulo_card"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
             android:layout_marginBottom="8dp"
             android:gravity="center"
             android:textColor="#EFEBE9"
             android:textSize="14sp"
             android:textStyle="bold"
-            android:ellipsize="end"
             android:singleLine="true"
-            app:layout_constraintBottom_toBottomOf="parent"
+            android:ellipsize="end"
+            app:layout_constraintTop_toBottomOf="@id/iv_capa"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
             tools:text="Fernando Pessoa" />
 
         <ImageButton
-            android:id="@+id/btn_favorito"
-            android:layout_width="24dp"
-            android:layout_height="24dp"
-            android:layout_marginTop="8dp"
-            android:layout_marginEnd="8dp"
+            android:id="@+id/btn_favorito_card"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="4dp"
             android:background="@android:color/transparent"
-            android:src="@drawable/ic_star_empty"
-            android:contentDescription="Favoritar"
+            android:src="@drawable/ic_star_outline_white"
+            android:contentDescription="Favoritar item"
             app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintEnd_toEndOf="parent" />
-
+            app:layout_constraintEnd_toEndOf="parent"
+            app:tint="#d0c6ac"/>
     </androidx.constraintlayout.widget.ConstraintLayout>
-
-</androidx.cardview.widget.CardView>
+</com.google.android.material.card.MaterialCardView>

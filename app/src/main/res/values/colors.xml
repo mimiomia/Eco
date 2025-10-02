@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="vastidao_cosmica">#151a22</color>
+    <color name="brilho_ideias">#EFEBE9</color>
+    <color name="ouro_sutil">#d0c6ac</color>
+    <color name="glass_semi_transparent">#33282E3A</color>
 </resources>
